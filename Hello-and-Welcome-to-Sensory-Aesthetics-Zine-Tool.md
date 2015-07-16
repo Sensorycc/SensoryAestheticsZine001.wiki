@@ -44,10 +44,10 @@ TODO List for issue one:
 - [X] Make top margin smaller and bottom margin larger
 
 Writing / Editing Work:
-- [ ] Edit code page content
+- [x] Edit code page content
 - [ ] Work on writing for 'Trending towards Empath'
 - [ ] Personal and Communal Computing
-- [ ] Kill the rectangles
+- [x] Kill the rectangles
 - [ ] Documentation of XML format 
 
 TODO List for zine engine:
