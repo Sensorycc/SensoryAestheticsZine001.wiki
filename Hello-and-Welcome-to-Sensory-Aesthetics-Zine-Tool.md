@@ -3,9 +3,9 @@ Welcome to the first issue of the Sensory Aesthetics fanzine. This zine is about
 Making your own zine:
 Edit zine.xml and add your own content or make a program than can output the xml content.
 
-`<?xml version="1.0"?>`
-`<zine>`
-`<cover id="1">`
+    `<?xml version="1.0"?>`
+    `<zine>`
+    `<cover id="1">`
 	`<page id="2">`
 		`<heading>Hello World</heading>`
 	`</page>`
@@ -14,8 +14,8 @@ Edit zine.xml and add your own content or make a program than can output the xml
 		`<subheading>A generative fanzine about the future of Computing.</subheading>`
 		`<footer>Issue 001: Compiled and rendered for Foocamp 2015 (n/200)</footer>`
 	`</page>`
-`</cover>`
-`<spread id="1">`
+    `</cover>`
+    `<spread id="1">`
 	`<page id="1">`
 	   `<heading></heading>`
 	   `<subheading></subheading>`
@@ -26,8 +26,8 @@ Edit zine.xml and add your own content or make a program than can output the xml
 	   `<subheading></subheading>`
 	   `<body></body>`
         `</page>  `
-`</spread>`
-`</zine>`
+    `</spread>`
+    `</zine>`
 
 TODO List for issue one:
 * Fix leading on cover / make fit on one line
