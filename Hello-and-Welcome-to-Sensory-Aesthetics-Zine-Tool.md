@@ -30,26 +30,26 @@ Edit zine.xml and add your own content or make a program than can output the xml
     </zine>
 
 TODO List for issue one:
-* Fix leading on cover / make fit on one line
-* Create cover generative images
-* Move inner margin in
-* Erase parenthesis from page 1
-* Make 'corkscrew treatment' for zine
-* Add space before last line of footer for page 4
-* Do some bg graphics that cross the spreads for pete's sake
-* Fix image sizes
-* Fix Spacemind image
-* Add Felix Hess photo
-* Personal / Communal Mural Art
-* Make top margin smaller and bottom margin larger
+- [ ] Fix leading on cover / make fit on one line
+- [ ] Create cover generative images
+- [ ] Move inner margin in
+- [ ] Erase parenthesis from page 1
+- [ ] Make 'corkscrew treatment' for zine
+- [ ] Add space before last line of footer for page 4
+- [ ] Do some bg graphics that cross the spreads for pete's sake
+- [ ] Fix image sizes
+- [ ] Fix Spacemind image
+- [ ] Add Felix Hess photo
+- [ ] Personal / Communal Mural Art
+- [ ] Make top margin smaller and bottom margin larger
 
 Writing / Editing Work:
-* Edit code page content
-* Work on writing for 'Trending towards Empath'
-* Personal and Communal Computing
-* Kill the rectangles
-* Documentation of XML format 
+- [ ] Edit code page content
+- [ ] Work on writing for 'Trending towards Empath'
+- [ ] Personal and Communal Computing
+- [ ] Kill the rectangles
+- [ ] Documentation of XML format 
 
 TODO List for zine engine:
-* Make string replacement tool with variable that can replace with generative text
-* Make body text larger
+- [ ] Make string replacement tool with variable that can replace with generative text
+- [ ] Make body text larger
