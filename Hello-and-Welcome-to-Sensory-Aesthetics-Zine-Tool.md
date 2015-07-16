@@ -12,6 +12,7 @@ TODO List for issue one:
 * Fix Spacemind image
 * Add Felix Hess photo
 * Personal / Communal Mural Art
+* Make top margin smaller and bottom margin larger
 
 Writing / Editing Work:
 * Edit code page content
