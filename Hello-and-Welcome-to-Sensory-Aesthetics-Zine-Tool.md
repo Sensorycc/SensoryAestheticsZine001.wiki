@@ -19,6 +19,7 @@ Writing / Editing Work:
 * Work on writing for 'Trending towards Empath'
 * Personal and Communal Computing
 * Kill the rectangles
+
 TODO List for zine engine:
 * Make string replacement tool with variable that can replace with generative text
 * Make body text larger
