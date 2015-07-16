@@ -32,7 +32,7 @@ Edit zine.xml and add your own content or make a program than can output the xml
 TODO List for issue one:
 - [ ] Fix leading on cover / make fit on one line
 - [ ] Create cover generative images
-- [ ] Move inner margin in
+- [X] Move inner margin in
 - [ ] Erase parenthesis from page 1
 - [ ] Make 'corkscrew treatment' for zine
 - [ ] Add space before last line of footer for page 4
@@ -41,7 +41,7 @@ TODO List for issue one:
 - [ ] Fix Spacemind image
 - [ ] Add Felix Hess photo
 - [ ] Personal / Communal Mural Art
-- [ ] Make top margin smaller and bottom margin larger
+- [X] Make top margin smaller and bottom margin larger
 
 Writing / Editing Work:
 - [ ] Edit code page content
