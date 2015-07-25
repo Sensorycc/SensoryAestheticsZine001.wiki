@@ -53,3 +53,4 @@ Writing / Editing Work:
 TODO List for zine engine:
 - [ ] Make string replacement tool with variable that can replace with generative text
 - [ ] Make body text larger
+- [ ] Make image placement use blend DARKEN to eliminate backgrounds
